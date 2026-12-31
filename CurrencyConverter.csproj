@@ -18,7 +18,7 @@
   <ItemGroup>
     <Compile Include="Program.cs" /><Compile Include="Core.cs" /><Compile Include="Ui.cs" />
     <Compile Include="LoginForm.cs" /><Compile Include="MainForm.cs" /><Compile Include="Pages.cs" />
-    <None Include="Data\*.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Include="*.json"><Link>Data\%(Filename)%(Extension)</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
